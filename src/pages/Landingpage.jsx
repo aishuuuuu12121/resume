@@ -1,0 +1,116 @@
+import React from 'react'
+import Button from '@mui/material/Button';
+import { Link } from 'react-router-dom';
+import './Landingpage.css'
+
+function Landingpage() {
+
+  return (
+    <div>
+      <section id='bg1'>
+        <div className='row pt-5'>
+          <div className='col-12 col-md-4'></div>
+          <div className='col-12 col-md-4 box py-5 border rounded mt-5 text-center'>
+          <h3>Designed to get hired.</h3>
+          <h4>Your skills, your story, your next job - all in one.</h4>
+          <Link to={'/resume-generator'}>
+          <Button sx={{backgroundColor: 'darkblue'}} variant="contained">Make your Resume</Button>
+          </Link>
+        </div>
+        <div className='col-12 col-md-4'> </div>
+        </div>
+
+      </section>
+      
+
+      <section className='p-5'>
+        <h3 className='text-center'>Tools</h3>
+        <div className='row'>
+          <div className='col-12 col-md-6 p-5'>
+            <h4>Resume</h4>
+<p>Create unlimited new resumes and easily edit them afterwards.</p>
+
+<h4>Cover Letters</h4>
+<p>Easily write professional cover letters.</p>
+
+<h4>Jobs</h4>
+<p>Automatically receive new and relevant job postings.</p>
+
+<h4>Applications</h4>
+<p>Effortlessly manage and track your job applications in an organized manner.</p>
+          </div>
+          <div className='col-12 col-md-6'>
+            <img src="https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/219812903/original/286d3f15c2b721b5886f84d164e9347cbaff2ed5/do-a-modern-resume-or-professional-cv-design-also-redesign-your-old-design.jpg" alt="" width={'70%'}/>
+          </div>
+        </div>
+
+      </section>
+
+      <section id='bg2'> </section>
+
+      <section className='row p-5'>
+        <h3 className='text-center my-3'>Testimony</h3>
+        <div className='col-12 col-md-6'>
+          <h4>Trusted by professionals worldwide.</h4>
+<p>At LiveCareer, we don't just help you create résumés — we help you land the job. Whether you're a seasoned professional or just starting out, our tools are designed to get results.</p>
+
+<p>In fact, users who used LiveCareer reported getting hired an average of 48 days faster.</p>
+
+<p>Join thousands of job-seekers who’ve fast-tracked their careers with a résumé that truly stands out.</p>
+        </div>
+        
+        <div className='col-12 col-md-6'>
+          <div className='row'>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'} />
+            </div>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'} />
+            </div>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'} /> 
+            </div>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'}/>
+            </div>
+
+          </div>
+          <div className='row'>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'}/>
+            </div>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'}/>
+            </div>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'} />
+            </div>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'} />
+            </div>
+
+          </div>
+          <div className='row'>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'} />
+            </div>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'} />
+            </div>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'} />
+            </div>
+            <div className='col-3'>
+              <img src="https://png.pngtree.com/png-vector/20240322/ourlarge/pngtree-trendy-employee-details-png-image_12183106.png" alt="" width={'50px'} />
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+      
+    </div>
+  )
+}
+
+export default Landingpage
